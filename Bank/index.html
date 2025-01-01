@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">NexusBank</div>
+            <ul>
+                <li><a href="#"><i class="icon">🏠</i></a></li>
+                <li><a href="#"><i class="icon">💳</i></a></li>
+                <li><a href="#"><i class="icon">⚙️</i></a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header>
+                <input type="text" class="search-bar" placeholder="Search payment">
+                <div class="user-profile">
+                    Hi Stefan! <img src="https://via.placeholder.com/40" alt="User Avatar">
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <section class="dashboard-content">
+                <!-- Revenue Flow -->
+                <div class="widget revenue-flow">
+                    <h3>Revenue Flow</h3>
+                    <canvas id="revenueChart"></canvas>
+                </div>
+
+                <!-- Card Details -->
+                <div class="widget card-details">
+                    <h3>My Card</h3>
+                    <div class="card-info">
+                        <p>Total Balance</p>
+                        <h2>$22,350.50</h2>
+                        <p>4358 4445 0968 3233</p>
+                    </div>
+                </div>
+
+                <!-- Expenses -->
+                <div class="widget expenses">
+                    <h3>Available</h3>
+                    <canvas id="expensesChart"></canvas>
+                </div>
+
+                <!-- Income and Expense -->
+                <div class="widget income-expense">
+                    <div>
+                        <h4>Income</h4>
+                        <p>$2,240 <span class="growth">+12%</span></p>
+                    </div>
+                    <div>
+                        <h4>Expense</h4>
+                        <p>$1,750 <span class="growth">+9%</span></p>
+                    </div>
+                </div>
+
+                <!-- Transactions -->
+                <div class="widget transactions">
+                    <h3>Transactions</h3>
+                    <ul>
+                        <li>Figma - $15.00</li>
+                        <li>Grammarly - $10.00</li>
+                        <li>Blender - $15.00</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
